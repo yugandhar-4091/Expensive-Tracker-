@@ -1,0 +1,48 @@
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:22px;
+  margin-top:30px;
+}
+
+.expense-card{
+  background:linear-gradient(135deg,#8b5cf6,#6366f1);
+  color:white;
+  border-radius:22px;
+  padding:22px;
+  min-height:150px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  box-shadow:0 14px 40px rgba(99,102,241,.5);
+  transition:.3s;
+}
+
+.expense-card:hover{
+  transform:translateY(-6px) scale(1.02);
+}
+
+.card-header h3{font-size:18px;}
+.date{opacity:.7;font-size:12px;}
+.category{opacity:.8;margin:6px 0;}
+
+.card-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.amount{
+  font-size:22px;
+  font-weight:700;
+}
+
+.amount.Expense{color:#fecaca;}
+.amount.Income{color:#bbf7d0;}
+
+.card-footer button{
+  background:none;border:none;color:white;font-size:20px;cursor:pointer;
+}
+@media(max-width:600px){
+  .expense-card{min-height:130px;}
+}
